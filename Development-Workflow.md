@@ -2,7 +2,11 @@ This page defines the workflow for development, i.e. branch naming conventions, 
 
 # Branches
 
-Standard convention for development branches is to branch off the `apl-fy24` branch which is the primary development branch for the repository, the merging of this branch will mark a new release. Naming of branches should be `<issue number>-<short description related to issue title>`.
+Standard convention for **development** branches is to branch off the `apl-fy24` branch which is the primary development branch for the repository, the merging of this branch will mark a new release. For user/developer docs, you can branch off `main` to encourage these documentation updates to be merged more immediately. Naming of branches should be `<issue number>-<short description related to issue title>`. Also, it is important to be aware of what remote(s) you are pulling from and pushing to, do not make the mistake of trying to push/pull from the archived ANMS repositories, such as anms-ace. 
+
+# Pull requests
+
+Some of the PR workflow is already enforced by Github rules, such as when a PR can be merged or deleting the merge source branch. One convention not (yet) enforced is that there should be a single assignee for a PR who will manage it through review and merging. Ideally, this single assignee is the one who created the PR and did the development work for the PR, so it should be their duty to solicit reviews, answer questions, and try to get it merged in a timely manner. This will help us avoid PRs staying un-merged indefinitely.  
 
 # Source Labeling
 
