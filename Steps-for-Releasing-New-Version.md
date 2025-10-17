@@ -18,7 +18,8 @@ Release steps:
 1. Go to Draft a new release, then under "select a tag", make a new version tag (e.g. "v2.0.1") targeting the correct (main) branch
 1. Specify the release title, generate release notes for the changelog, set it as the latest release, then publish
 1. Close the associated milestone after the release, verifying that there are no open issues or PRs
-1. For PyPI, if the release tag didn't automatically trigger the CI actions, you can run them manually, locally following [these](https://packaging.python.org/en/latest/guides/distributing-packages-using-setuptools/#uploading-your-project-to-pypi) python docs.
+1. Check if the release tag automatically triggered a CI action by going to the Actions tab and seeing if there are any jobs run for the tag
+1. For PyPI, if the release tag didn't automatically trigger the CI action, you can run them manually in a local working copy of the repo on the tag (run `git checkout vX.Y.Z`), locally following [these](https://packaging.python.org/en/latest/guides/distributing-packages-using-setuptools/#uploading-your-project-to-pypi) python docs.
    The goal is to get an access/API token for your PyPI account, copying from the upstream, and uploading the distribution to PyPI using twine
    Specifically the following steps:
    ```sh
