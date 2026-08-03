@@ -23,7 +23,7 @@ When it is time to release a new version of CAMP (either a minor or major versio
 1. Close the associated milestone after the release, verifying that there are no open issues or PRs.
 1. Check if the release tag automatically triggered a CI action by going to the Actions tab and seeing if there are any jobs run for the tag.
    For PyPi, if the release tag didn't automatically trigger the CI action follow the procedure below in [[Manual PyPi Release]] section.
-1. On the main branch, update its `pyproject.toml` version number to distinguish it from the new tag version.
+1. On the main branch, update its `pyproject.toml` version number to distinguish it as [greater than new tag version](https://packaging.python.org/en/latest/specifications/version-specifiers/#summary-of-permitted-suffixes-and-relative-ordering) by appending `.post0`.
 
 ## Manual PyPi Release
 You can run them manually in a local working copy of the repo on the tag (run `git checkout vX.Y.Z`), locally following [these](https://packaging.python.org/en/latest/guides/distributing-packages-using-setuptools/#uploading-your-project-to-pypi) python docs.
